@@ -1,1 +1,1 @@
-_Sidebar
+[Commit rules](https://github.com/yokonohana/Eisenkrone/wiki/Commit-Rules)
